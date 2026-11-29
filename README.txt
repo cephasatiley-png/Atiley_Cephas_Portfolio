@@ -6,8 +6,7 @@ Open index.html in a browser, or upload the folder to any static host (Netlify, 
   to your profile URL, for example: const IG="https://www.instagram.com/yourhandle";
 - Needs internet only for Google Fonts (Bricolage Grotesque, Inter, Cormorant Garamond).
 
-NEW: Report and Gallery
-- assets/Atiley_Cephas_IT_Intern_Progress_Report.pdf is the downloadable report (Report section, linked by relative path, keep it inside assets/).
-- Gallery categories: Networking, Hardware, UI/UX Design. Click "Add media" (or drag and drop) to upload photos and videos.
-- Uploads are stored in the browser you upload from (IndexedDB). They survive refreshes but are NOT visible to other visitors or other devices.
-  To publish permanently, host the files in the folder and ask for them to be added to the page, or keep your master copies elsewhere.
+Report and Gallery
+- assets/Atiley_Cephas_IT_Intern_Progress_Report.pdf is the downloadable report (keep it inside assets/).
+- To add pictures or videos to the gallery: put the file in assets/gallery/, then open gallery-items.js
+  and copy one of the blocks. The instructions are written at the top of that file.
