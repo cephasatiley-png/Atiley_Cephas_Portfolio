@@ -8,9 +8,9 @@ After this one-time setup, you can log in at `yoursite.com/admin.html` from any 
 
 ## Step 1. Create the Supabase project (5 min)
 
-1. Go to **supabase.com** and sign up (free).
+1. Go to **supabase.com** and sign up (it is free).
 2. Click **New project**. Give it a name (e.g. `portfolio`), set a database password (save it somewhere safe), and pick the region closest to Ghana (a Europe region such as London or Frankfurt is usually best).
-3. Wait about a minute while it is created.
+3. Wait about a minute while the project is created.
 
 ## Step 2. Create the gallery storage and rules (2 min)
 
@@ -72,7 +72,7 @@ In Supabase go to **Authentication → URL Configuration**. Set **Site URL** to 
 - **Video format:** use **MP4 (H.264)**. iPhone `.MOV` files and `.mkv` files may not play in every browser. Export or convert to MP4 first.
 - **File size:** Supabase's free plan allows up to **50 MB per file**, about **1 GB** total storage and limited monthly bandwidth (check supabase.com/pricing for current numbers). Photos are shrunk automatically before upload to save space. For long videos, compress them first (e.g. with HandBrake).
 - **HEIC photos:** save as JPG or PNG first. Most phones do this automatically when picking from the gallery.
-- **Free projects can pause** after a period with no activity (about a week). If the gallery ever shows "could not load", open your Supabase dashboard and click **Restore project**. Any visit to the site or admin login counts as activity.
+- **Free projects can pause** after a period of inactivity (about a week). If the gallery ever fails to load, open your Supabase dashboard and click **Restore project**. Any visit to the site or admin login counts as activity.
 - **Backup:** keep your original photos and videos on your own device or drive too.
 - **Old uploads:** anything uploaded in the earlier version lived only in that one browser. It cannot be moved automatically, so upload those files again through the admin page.
 
@@ -80,7 +80,7 @@ In Supabase go to **Authentication → URL Configuration**. Set **Site URL** to 
 
 | Message | Fix |
 |---|---|
-| Gallery shows "coming soon" | `js/config.js` still has the placeholder values (Step 4). |
+| Admin page says "Almost there" | `js/config.js` still has the placeholder values (Step 4). Until it is filled in, the gallery shows only the built-in items. |
 | "Wrong email or password" | Check the user you created in Step 3. |
 | "Not allowed: this account is not the admin email" | The email in `supabase-setup.sql` (Step 2) must match the one you log in with. Fix it and run the SQL again. |
 | Upload says larger than 50 MB | Compress or trim the video. |

@@ -7,6 +7,7 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0E0F11">
 <title>Admin | Atiley Cephas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap">
 <link rel="stylesheet" href="css/styles.css">
@@ -58,7 +59,7 @@
   <div data-v="dash" hidden>
     <div class="adm-card">
       <h2>Upload photos &amp; videos</h2>
-      <p class="note">Anything you upload shows on the live gallery straight away, for every visitor. Photos are resized automatically. Videos: use MP4 (H.264), up to <span id="maxmb">50</span> MB each.</p>
+      <p class="note">Anything you upload appears in the live gallery straight away, for every visitor. Photos are resized automatically. For videos, use MP4 (H.264) files of up to <span id="maxmb">50</span> MB each.</p>
       <div class="gup" id="drop">
         <div class="row">
           <label for="gc">Category</label>
@@ -66,7 +67,7 @@
           <label class="btn" for="gf" style="cursor:pointer">Choose files</label>
           <input id="gf" type="file" accept="image/*,video/*" multiple hidden>
         </div>
-        <p class="note">…or drag and drop files here. Each file is titled by its file name; you can rename it below.</p>
+        <p class="note">Or drag and drop files here. Each file is titled with its file name, and you can rename it below.</p>
       </div>
       <ul class="queue" id="queue" aria-live="polite"></ul>
     </div>
