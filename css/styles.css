@@ -116,3 +116,16 @@ nav ul{gap:1.05rem}
 #lb .bar{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}#lb .ib{color:#F4F1EA;border-color:rgba(255,255,255,.3)}
 #lb .x{position:absolute;top:calc(1rem + env(safe-area-inset-top,0px));right:1rem}
 @media(max-width:760px){.facts{grid-template-columns:repeat(2,auto)}}
+
+/* Print: a clean, ink-friendly copy of the portfolio */
+@media print{
+ header,.dock,#pb,#cg,.mq,.cta,.gtabs,#gallery,#lb,.form,.tg,#toast,.skip,.ib,.btn,.soc,.hero::before,.hero::after,body::after{display:none!important}
+ html,body{background:#fff!important;color:#000!important}
+ *{box-shadow:none!important;animation:none!important;transition:none!important}
+ .rv{opacity:1!important;transform:none!important}
+ section{padding:1.2rem 0!important;break-inside:avoid-page}
+ .card,.job{break-inside:avoid;border-color:#bbb!important;background:#fff!important}
+ h1,h2,h3,p,li,span,b,strong,em{color:#000!important}
+ a{color:#000!important;text-decoration:none}
+ a[href^="http"]::after{content:" (" attr(href) ")";font-size:.7em;color:#444}
+}

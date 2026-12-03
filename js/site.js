@@ -8,7 +8,7 @@ $('#tt').onclick=()=>{const n=R.dataset.theme==='light'?'dark':'light';R.dataset
 const tg=$('.tg'),menu=$('#menu');
 tg.onclick=()=>{const o=menu.classList.toggle('open');tg.setAttribute('aria-expanded',o)};
 $$('#menu a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');tg.setAttribute('aria-expanded','false')});
-$$('.ig').forEach(a=>a.onclick=e=>{if(IG){a.href=IG;a.target='_blank';a.rel='noopener'}else{e.preventDefault();toast('Instagram link coming soon. Please use WhatsApp or email for now.')}});
+$$('.ig').forEach(a=>a.onclick=e=>{if(IG){a.href=IG;a.target='_blank';a.rel='noopener'}else{e.preventDefault();toast('The Instagram link is coming soon. Please use WhatsApp or email for now.')}});
 $$('.cp').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c);toast('Copied: '+b.dataset.c)}catch(e){toast(b.dataset.c)}});
 $('#up').onclick=()=>scrollTo({top:0,behavior:rm?'auto':'smooth'});
 const pb=$('#pb'),up=$('#up');

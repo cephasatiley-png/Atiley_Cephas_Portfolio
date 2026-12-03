@@ -37,7 +37,7 @@ $('#loginForm').onsubmit=async e=>{e.preventDefault();const m=$('#loginMsg');m.t
  if(b)b.disabled=false;
  if(error)m.textContent=/invalid|credentials/i.test(error.message)?'Wrong email or password.':error.message;else $('#pass').value=''};
 $('#forgot').onclick=async()=>{const m=$('#loginMsg'),em=$('#email').value.trim();
- if(!em){m.textContent='Type your email above first, then click "Forgot password?".';return}
+ if(!em){m.textContent='Type your email above, then click “Forgot password?”.';return}
  const {error}=await sb.auth.resetPasswordForEmail(em,{redirectTo:location.origin+location.pathname});
  if(error)m.textContent=error.message;else{m.textContent='';toast('If that email has an account, a reset link is on its way.')}};
 $('#outBtn').onclick=()=>sb.auth.signOut();
@@ -134,8 +134,8 @@ function videoPoster(f){return new Promise(res=>{
 
 async function uploadOne(f,cat,say){
  const kind=f.type.startsWith('video/')?'video':f.type.startsWith('image/')?'image':null;
- if(!kind)throw new Error('Not a photo or video.');
- if(f.size>MAX)throw new Error('Larger than '+(C.MAX_MB||50)+' MB. Compress it or trim it first.');
+ if(!kind)throw new Error('This file is not a photo or a video.');
+ if(f.size>MAX)throw new Error('This file is larger than '+(C.MAX_MB||50)+' MB. Compress or trim it first.');
  say('Preparing…');
  let main=f,thumb=null,ext=extOf(f);
  if(kind==='image'){const r=await prepImage(f);main=r.main;thumb=r.thumb;ext=r.ext}else thumb=await videoPoster(f);
